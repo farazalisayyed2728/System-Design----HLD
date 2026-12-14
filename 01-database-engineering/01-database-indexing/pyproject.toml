@@ -1,0 +1,24 @@
+[project]
+name = "01-database-indexing"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sayyed Faraz Ali", email = "farazalisayyed2728@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "django>=5.2.20",
+    "psycopg[binary]>=3.3.10",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+01-database-indexing = "_01_database_indexing:main"
+
+[tool.uv.build-backend]
+module-name = "_01_database_indexing"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
