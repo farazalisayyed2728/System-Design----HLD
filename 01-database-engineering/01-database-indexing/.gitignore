@@ -1,0 +1,4 @@
+.env
+.venv/
+__pycache__/
+*.pycuv run python manage.py migrate
